@@ -2,6 +2,8 @@
 
 SMEW_SS is an extension of the SMEW model for simulating enhanced weathering processes. It incorporates the effects of soil structure and the mixing of added rock powder particles.
 
+For most up-to-date version of SMEW: Please go to https://github.com/MatteoBertagni/SMEW
+
 ## License
 
 This repository builds upon the original SMEW model and is licensed under the Creative Commons Attribution–NonCommercial 4.0 International License (CC BY-NC 4.0). See `License.txt` for details.
